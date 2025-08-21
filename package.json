@@ -1,0 +1,39 @@
+{
+  "name": "universal-ai-mcp-server",
+  "version": "3.0.0",
+  "description": "Universal AI MCP Server - Multi-provider AI gateway supporting Azure OpenAI, xAI Grok, Google Gemini, Groq, and local Ollama models with intelligent routing",
+  "main": "dist/index.js",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Daniel-DDV/universal-ai-mcp-server"
+  },
+  "homepage": "https://github.com/Daniel-DDV/universal-ai-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/Daniel-DDV/universal-ai-mcp-server/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "test": "node scripts/start.js",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build"
+  },
+  "keywords": ["mcp", "azure", "openai", "xai", "grok", "gemini", "groq", "ollama", "agent", "ai", "claude", "model-context-protocol", "universal-ai", "multi-provider"],
+  "author": "Daniel-DDV",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "openai": "^4.77.0",
+    "dotenv": "^16.3.1",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3"
+  }
+}
